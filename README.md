@@ -1,7 +1,7 @@
 # 🎬 BookMyShow Clone
 
 A full-featured movie ticket booking web application inspired by BookMyShow.
-This project allows users to browse movies, view details, and simulate ticket booking with a modern UI.
+This project allows users to Latest movies, view details.
 
 ---
 
